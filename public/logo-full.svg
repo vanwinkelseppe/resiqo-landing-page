@@ -18,8 +18,8 @@
     <tspan fill="#0b2f6b">Resi</tspan><tspan fill="#2fc6b3">qo</tspan>
   </text>
   
-  <line x1="92" y1="343" x2="110" y2="343" stroke="#2fc6b3" stroke-width="3" stroke-linecap="round"></line>
-  <line x1="250" y1="343" x2="268" y2="343" stroke="#2fc6b3" stroke-width="3" stroke-linecap="round"></line>
+  <line x1="58" y1="343" x2="76" y2="343" stroke="#2fc6b3" stroke-width="3" stroke-linecap="round"></line>
+  <line x1="284" y1="343" x2="302" y2="343" stroke="#2fc6b3" stroke-width="3" stroke-linecap="round"></line>
   <text x="180" y="349" text-anchor="middle" font-family="Manrope, &#39;Segoe UI&#39;, system-ui, sans-serif" font-weight="500" font-size="18" fill="#0b2f6b">More time for people.</text>
   <text x="180" y="377" text-anchor="middle" font-family="Manrope, &#39;Segoe UI&#39;, system-ui, sans-serif" font-weight="500" font-size="18" fill="#0b2f6b">Less time for paperwork.</text>
 </svg>
