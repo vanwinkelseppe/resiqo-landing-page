@@ -5,10 +5,14 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="description" content="Resiqo: Smart Living Management. Beheerssoftware voor assistentiewoningen. Binnenkort beschikbaar." />
   <title>Resiqo: Smart Living Management</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+  <link rel="canonical" href="https://resiqo.be/" />
+  <link rel="icon" href="logo-mark.svg" type="image/svg+xml" />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="nl_BE" />
+  <meta property="og:url" content="https://resiqo.be/" />
+  <meta property="og:title" content="Resiqo: Smart Living Management" />
+  <meta property="og:description" content="Beheerssoftware voor assistentiewoningen. Binnenkort beschikbaar." />
+  <meta property="og:image" content="https://resiqo.be/logo.png" />
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
@@ -27,31 +31,45 @@
 
       <div class="features">
         <div class="feature">
-          <div class="feature-icon"><i class="bi bi-buildings"></i></div>
+          <div class="feature-icon"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 21V5l8-2v18M12 9l8 2v10M2 21h20M7 8h2M7 12h2M7 16h2M15 14h2M15 17h2"/></svg></div>
           <div class="feature-text">
-            <strong>Gebouwbeheer</strong>
-            <span>Appartementen, eigenaren en huurders in één overzicht</span>
+            <strong>Gebouw- en bewonersbeheer</strong>
+            <span>Appartementen, eigenaars, huurders, contactpersonen en medische info</span>
           </div>
         </div>
         <div class="feature">
-          <div class="feature-icon"><i class="bi bi-people"></i></div>
+          <div class="feature-icon"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12v18l-3-2-3 2-3-2-3 2zM9 8h6M9 12h6"/></svg></div>
           <div class="feature-text">
-            <strong>Bewonersregistratie</strong>
-            <span>Persoonsgegevens, contacten en medische info</span>
+            <strong>Facturatie en betalingen</strong>
+            <span>Facturen per e-mail, SEPA-domiciliëring, bankafschriften, nutsvoorschotten en indexering</span>
           </div>
         </div>
         <div class="feature">
-          <div class="feature-icon"><i class="bi bi-file-earmark-text"></i></div>
+          <div class="feature-icon"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6h11M9 12h11M9 18h11M4 6h.01M4 12h.01M4 18h.01"/></svg></div>
           <div class="feature-text">
-            <strong>Administratie</strong>
-            <span>Contracten, betalingen en facturatie vereenvoudigd</span>
+            <strong>Wachtlijst</strong>
+            <span>Kandidaten opvolgen, ook aanvragen die per e-mail binnenkomen</span>
           </div>
         </div>
         <div class="feature">
-          <div class="feature-icon"><i class="bi bi-box-seam"></i></div>
+          <div class="feature-icon"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H9l-5 4zM8 9h8M8 12h5"/></svg></div>
           <div class="feature-text">
-            <strong>Onderhoud &amp; voorraad</strong>
-            <span>Stockbeheer en onderhoudsopvolging</span>
+            <strong>Communicatie</strong>
+            <span>Kalender, inschrijvingen voor activiteiten, nieuwsbrieven, vergaderingen en brieven</span>
+          </div>
+        </div>
+        <div class="feature">
+          <div class="feature-icon"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg></div>
+          <div class="feature-text">
+            <strong>Eigenaarsportaal</strong>
+            <span>Eigenaars bekijken zelf hun facturen en nutskosten</span>
+          </div>
+        </div>
+        <div class="feature">
+          <div class="feature-icon"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16v16H4zM8 12l3 3 5-6"/></svg></div>
+          <div class="feature-text">
+            <strong>Taken en onderhoud</strong>
+            <span>Stappenplannen, plaatsbeschrijvingen, parking, onderhoudscontracten en voorraad</span>
           </div>
         </div>
       </div>
@@ -62,8 +80,9 @@
     </main>
 
     <footer>
-      <p>&copy; 2026 Resiqo &nbsp;&middot;&nbsp; <a href="mailto:info@resiqo.be">info@resiqo.be</a></p>
+      <p>&copy; <span id="year">2026</span> Resiqo &nbsp;&middot;&nbsp; <a href="mailto:info@resiqo.be">info@resiqo.be</a> &nbsp;&middot;&nbsp; <a href="privacy.html">Privacy</a></p>
     </footer>
   </div>
+  <script src="year.js"></script>
 </body>
 </html>
